@@ -1,9 +1,14 @@
 {
   "name": "@local/maibot-bridge",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "description": "DSH side of the MaiBot bridge: port test, MaiBot persona/learning sync, DSH memory capsule, chat dialog and rolling conversation compression.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sunhaochen28/dsh-connect-maibot.git"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
