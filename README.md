@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DSH 端：@local/maibot-bridge
 
 这是 MaiBot ↔ DSH 双端桥接的 DSH 插件部分。
@@ -7,3 +8,7 @@
 - patch：`cordis.patch.yml`
 
 完整安装、端口、功能、压缩机制与恢复说明见上级目录的 [README.md](../README.md)。
+=======
+# dsh-connect-maibot
+Achieve interconnection between dsh and maibot
+>>>>>>> 469ee8c0fd4b5eedcdec0e49d8dd9508b6736fc5
