@@ -1,0 +1,4 @@
+# MaiBot bridge plugin row. The patch is applied by the DSH bundle installer.
+- insert:
+    - id: maibot-bridge
+      name: '@local/maibot-bridge'
